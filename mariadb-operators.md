@@ -1,16 +1,16 @@
 ---
-date: 2026-12-28 09:00:00 +0700
+date: 2026-12-28 01:03:00 +0700
 title: MariaDB Operators
-group:
+group: 3-C
 sorts: 18
 terms: programming
 owner: Anggita Nur Azzahra
-description: Dokumentasi operator di MariaDB, mulai dari aritmetika sampai urutan pengerjaannya
+description: Dokumentasi operator di MariaDB, mulai dari aritmetika sampai l
 ---
  
 ## General
  
-Operator dipakai buat menghitung, memberi nilai, membandingkan, dan menggabungkan kondisi di query. Di sini aku bahas operator aritmetika, *assignment*, perbandingan, logika, dan urutan pengerjaannya (*operator precedence*).
+jadi pada mariadb Operator ini dipakai buat menghitung, memberi nilai, membandingkan, dan menggabungkan kondisi di query. Di sini saya bahas operator aritmetika, assignment, perbandingan, logika, dan urutan pengerjaannya (*operator precedence*).
  
 ## Attribute
  
