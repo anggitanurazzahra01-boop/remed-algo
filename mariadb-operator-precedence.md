@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27 09:00:00 +0700
+date: 2026-12-27 19:22:00 +0700
 title: MariaDB Operator Precedence
 group: 3-C
 sorts: 8
