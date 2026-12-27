@@ -10,7 +10,11 @@ description: Dokumentasi operator logika di MariaDB
  
 ## General
  
-jadi pada mariadb Operator logika dipakai buat menggabungkan atau membalik kondisi. Hasilnya `1`, `0`, atau `NULL`.
+Operator logika dipakai buat menggabungkan atau membalik kondisi. Hasilnya `1`, `0`, atau `NULL`.
+ 
+Di MariaDB, angka `0` dianggap salah dan angka selain `0` dianggap benar. `NULL` artinya nilainya tidak diketahui.
+ 
+Ada `AND` (`&&`), `OR` (`||`), `NOT` (`!`), dan `XOR`. `XOR` bernilai benar kalau jumlah nilai yang benar ganjil, dan hasilnya `NULL` kalau salah satu nilainya `NULL`.
  
 ## Attribute
  
