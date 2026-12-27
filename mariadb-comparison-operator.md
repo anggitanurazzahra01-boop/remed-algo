@@ -10,7 +10,11 @@ description: Dokumentasi operator perbandingan di MariaDB
  
 ## General
  
-Operator perbandingan itu dipakai buat membandingkan nilai, biasanya di `WHERE` atau saat menggabungkan tabel. Hasilnya `1` (benar), `0` (salah), atau `NULL`.
+Operator perbandingan dipakai buat membandingkan nilai, biasanya di `WHERE` atau saat menggabungkan tabel. Hasilnya `1` (benar), `0` (salah), atau `NULL`.
+ 
+Misalnya `price > 10` cuma menampilkan barang yang harganya di atas 10. Baris yang hasil perbandingannya `0` atau `NULL` tidak ikut tampil.
+ 
+Operatornya mencakup `=`, `!=`, `<`, `>`, `<=`, `>=`, `<=>`, `BETWEEN`, `IN`, dan `IS`. Ada juga fungsi seperti `COALESCE`, `GREATEST`, dan `LEAST`.
  
 ## Attribute
  
