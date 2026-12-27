@@ -12,6 +12,10 @@ description: Mengecek syarat baru kalau syarat sebelumnya salah
  
 `else if` dipakai buat mengecek syarat baru kalau syarat sebelumnya `false`.
  
+Bayangkan kaya menyaring satu per satu. Syarat pertama dicek dulu, kalau tidak cocok baru lanjut ke syarat berikutnya. `else` di akhir jadi jalan terakhir kalau semuanya tidak cocok.
+ 
+Bentuknya `if`, lalu satu atau beberapa `else if`, lalu `else`. Misalnya ucapan salam bisa dibagi tiga: sebelum jam 12 "Good morning", sebelum jam 18 "Good day", dan selebihnya "Good evening".
+ 
 ## Attribute
  
 ```java
