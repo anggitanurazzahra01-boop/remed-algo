@@ -10,7 +10,27 @@ description: Dokumentasi operator di MariaDB, mulai dari aritmetika sampai l
  
 ## General
  
-jadi pada mariadb Operator ini dipakai buat menghitung, memberi nilai, membandingkan, dan menggabungkan kondisi di query. Di sini saya bahas operator aritmetika, assignment, perbandingan, logika, dan urutan pengerjaannya (*operator precedence*).
+jadi Operator itu dipakai buat menghitung, memberi nilai, membandingkan, dan menggabungkan kondisi di query. Di sini aku bahas operator aritmetika, *assignment*, perbandingan, logika, dan urutan pengerjaannya (*operator precedence*).
+ 
+Hitungan bisa dilakukan pada angka langsung maupun pada kolom, misalnya `price * quantity` untuk mendapat total harga.
+ 
+Variabel user diawali tanda `@` dan berguna buat menyimpan nilai sementara yang dipakai lagi di query berikutnya.
+ 
+Misalnya `price > 10` cuma menampilkan barang yang harganya di atas 10. Baris yang hasil perbandingannya `0` atau `NULL` tidak ikut tampil.
+ 
+Di MariaDB, angka `0` dianggap salah dan angka selain `0` dianggap benar. `NULL` artinya nilainya tidak diketahui.
+ 
+Mirip aturan matematika, perkalian dikerjakan sebelum penjumlahan. Kalau urutannya tidak diperhatikan, hasil query bisa beda dari yang dimaksud.
+ 
+Ada `+` untuk tambah, `-` untuk kurang atau tanda negatif, `*` untuk kali, `/` untuk bagi, dan `%` untuk sisa bagi. Pembagian dengan nol menghasilkan `NULL`.
+ 
+Ada dua operatornya, `:=` dan `=`. `:=` selalu berarti memberi nilai, sedangkan `=` baru memberi nilai kalau dipakai di `SET` atau klausa `SET` pada `UPDATE` dan `INSERT`.
+ 
+Operatornya mencakup `=`, `!=`, `<`, `>`, `<=`, `>=`, `<=>`, `BETWEEN`, `IN`, dan `IS`. Ada juga fungsi seperti `COALESCE`, `GREATEST`, dan `LEAST`.
+ 
+Ada `AND` (`&&`), `OR` (`||`), `NOT` (`!`), dan `XOR`. `XOR` bernilai benar kalau jumlah nilai yang benar ganjil, dan hasilnya `NULL` kalau salah satu nilainya `NULL`.
+ 
+Urutan teratas diisi `INTERVAL`, lalu `COLLATE`, operator unary, perkalian dan pembagian, penjumlahan dan pengurangan, perbandingan, baru `NOT`, `AND`, `XOR`, `OR`, dan terakhir *assignment*. Tanda kurung bisa dipakai buat mengubah urutan itu.
  
 ## Attribute
  
