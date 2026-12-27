@@ -10,7 +10,11 @@ description: Dokumentasi modul path untuk mengolah alamat file
  
 ## General
  
-Path module dipakai buat mengolah alamat (path) file dan folder. Windows pakai `\`, sedangkan Linux dan macOS pakai `/`, jadi modul ini membantu supaya kode tetap jalan di keduanya. Modul bawaan Node.js, jadi tidak perlu di-install.
+setelah saya baca di w3school Path module dipakai buat mengolah alamat (path) file dan folder. Windows pakai `\`, sedangkan Linux dan macOS pakai `/`, jadi modul ini membantu supaya kode tetap jalan di keduanya. Modul bawaan Node.js, jadi tidak perlu di-install.
+ 
+Daripada menyambung alamat file manual pakai `+`, modul ini mengurus tanda pemisahnya secara otomatis. Jadi kesalahan seperti garis miring dobel atau kurang bisa dihindari.
+ 
+Modul ini dipanggil dengan `require('path')` atau `import`. Fungsinya antara lain mengambil nama file (`basename`), nama folder (`dirname`), dan ekstensi (`extname`), menggabungkan path (`join`, `resolve`), memecah dan menyusun path (`parse`, `format`), serta merapikan dan membandingkan path (`normalize`, `relative`). Ada juga `sep` dan `delimiter` yang nilainya mengikuti OS.
  
 ## Attribute
  
