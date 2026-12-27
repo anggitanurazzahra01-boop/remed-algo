@@ -9,7 +9,11 @@ description: "dokumentasi fungsi SQL MIN() untuk mencari nilai terkecil dalam su
 ---
 
 ## General
-MIN() adalah fungsi agregat di SQL yang dipakai untuk mencani nilai paling kecil dari sebuah kolom. Fungsi ini bisa dipakai pada data angka, teks, dan tanggal. Pada angka, hasilnya angka terendah. Pada teks, hasilnya teks yang berada di urutan paling awal. Pada tanggal, hasilnya tanggal yang paling lama.
+jadi MIN() itu fungsi di SQL buat cari nilai paling kecil di suatu kolom. Bisa dipakai untuk angka, teks, atau tanggal. Kalau teks, yang diambil urutan paling awal. Kalau tanggal, yang diambil paling lama.
+
+dan Disebut fungsi agregat karena banyak baris diringkas jadi satu nilai. Misalnya ada banyak harga barang, MIN() cukup mengembalikan satu harga yang paling murah. Kalau dipasangkan dengan GROUP BY, hasilnya satu nilai untuk tiap kelompok.
+
+Cara pakainya, tulis MIN(nama_kolom) setelah SELECT, lalu sebutkan tabelnya di FROM. Kalau cuma mau mencari di data tertentu, tambahkan WHERE. Kolom hasilnya bisa diberi nama pakai AS, misalnya SmallestPrice, supaya gampang dibaca. Kalau dipakai di kolom tanggal seperti BirthDate, hasilnya tanggal paling awal. Kalau mau nilai terkecil di tiap kategori, gabungkan dengan GROUP BY.
 
 ## Attribute
 Bentuk dasar penulisannya seperti ini
