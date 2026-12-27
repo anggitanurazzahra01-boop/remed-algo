@@ -10,7 +10,11 @@ description: Menjalankan kode kalau syarat if salah
  
 ## General
  
-`else` dipake buat menjalankan kode kalau syarat di `if` hasilnya `false`.
+`else` dipakai buat menjalankan kode kalau syarat di `if` hasilnya `false`.
+ 
+Dengan `else`, selalu ada satu dari dua blok yang jalan, tidak mungkin dua-duanya. Cocok untuk pilihan seperti lulus atau tidak lulus.
+ 
+Bentuknya `if (syarat) { ... } else { ... }`. Blok `if` jalan kalau syaratnya `true`, dan blok `else` jalan kalau `false`. Misalnya kalau `time` lebih kecil dari 18 dicetak "Good day", selain itu "Good evening".
  
 ## Attribute
  
