@@ -10,7 +10,11 @@ description: Menggabungkan atau membalik syarat
  
 ## General
  
-Operator logika dipakai buat menggabungkan atau membalik syarat di dalam `if`.
+Operator logika dipakai buat menggabungkan atau membalik syarat di dalam if.
+
+Jadi beberapa syarat bisa diperiksa dalam satu if, tidak perlu bikin if bertumpuk. Contohnya boleh akses kalau sudah login dan punya hak.
+
+Ada tiga operatornya: && (AND), || (OR), dan ! (NOT). Ketiganya bisa dipakai di if, else if, dan digabung pakai tanda kurung, misalnya untuk mengatur siapa saja yang boleh masuk ke sebuah sistem.
  
 ## Attribute
  
