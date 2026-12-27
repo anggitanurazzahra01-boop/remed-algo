@@ -10,7 +10,11 @@ description: Dokumentasi node js modul url untuk membaca dan menyusun alamat web
  
 ## General
  
-URL module dipakai buat memecah alamat web jadi bagian-bagian, menyusun URL, dan mengolah *query string*. Modul bawaan Node.js, jadi tidak perlu di-install. Untuk kode baru pakai class `URL`, karena `url.parse()` adalah cara lama yang udah tidak disarankan.
+URL module dipakai buat memecah alamat web jadi bagian-bagian, menyusun URL, dan mengolah *query string*. Modul bawaan Node.js, jadi tidak perlu di-install. Untuk kode baru pakai class `URL`, karena `url.parse()` adalah cara lama yang sudah tidak disarankan.
+ 
+Contohnya di `https://toko.com:8080/buku?judul=java#ulasan`, ada protokol `https:`, host `toko.com:8080`, path `/buku`, query `?judul=java`, dan hash `#ulasan`.
+ 
+Ada dua cara pakainya, yaitu class `URL` yang modern dan `url.parse()` yang lama. Setelah URL dipecah, tiap bagiannya bisa diambil sebagai properti. Parameter di *query string* bisa dibaca, ditambah, dan dihapus lewat `URLSearchParams`. Modul ini juga bisa dipakai di server file untuk menentukan file mana yang diminta.
  
 ## Attribute
  
