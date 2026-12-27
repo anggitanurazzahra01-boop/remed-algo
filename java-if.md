@@ -12,6 +12,10 @@ description: java if: Menjalankan kode kalau syaratnya benar
  
 `if` dipakai buat menjalankan kode kalau syaratnya `true`. Kalau `false`, kodenya dilewati.
  
+Alurnya begini: program mengecek syarat di dalam kurung. Kalau `true`, isi kurung kurawal dijalankan. Kalau `false`, isinya dilompati dan program lanjut ke baris setelahnya.
+ 
+Syarat di `if` bisa berupa perbandingan seperti `x > y` atau variabel `boolean` seperti `isLightOn`. Kata `if` harus huruf kecil. Kalau isinya cuma satu baris, kurung kurawal boleh tidak ditulis, tapi baris berikutnya tidak ikut `if`, jadi lebih aman selalu pakai kurung.
+
 ## Attribute
  
 ```java
