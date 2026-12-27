@@ -12,6 +12,10 @@ description: Dokumentasi batas minimum dan maksimum tinggi dan lebar di CSS
  
 `min-width`, `max-width`, `min-height`, dan `max-height` dipakai buat memberi batas paling kecil dan paling besar pada ukuran elemen, supaya tampilannya tetap enak di berbagai ukuran layar.
  
+Gampangnya, `max` itu batas atas dan `min` itu batas bawah. Elemen boleh membesar atau mengecil, asal tidak melewati batas tersebut.
+ 
+`max-width` mencegah elemen lebih lebar dari batas yang ditentukan. Ini berguna waktu jendela browser lebih kecil dari elemen, karena `width` biasa bisa memunculkan *scrollbar* ke samping, sedangkan `max-width` membuat elemen ikut mengecil.
+ 
 ## Attribute
  
 | Properti | Kegunaan | Nilai bawaan |
