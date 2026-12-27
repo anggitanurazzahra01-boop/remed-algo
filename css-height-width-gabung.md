@@ -10,9 +10,17 @@ description: Dokumentasi properti CSS untuk mengatur tinggi dan lebar elemen, te
  
 ## General
  
-`height` dan `width` dipakai buat mengatur tinggi dan lebar elemen. Secara bawaan, ukuran ini cuma untuk area isi (*content*), jadi belum termasuk `padding`, `border`, dan `margin`.
+`height` dan `width` dipakai buat mengatur tinggi dan lebar elemen. Ukuran ini cuma untuk area isi (*content*), belum termasuk `padding`, `border`, dan `margin`.
  
-nah Selain itu ada juga `min-width`, `max-width`, `min-height`, dan `max-height` buat memberi batas paling kecil dan paling besar. Ini berguna supaya tampilan tetap enak di layar kecil maupun besar.
+Bayangkan elemen itu kotak. Bagian paling dalam adalah isi, dikelilingi `padding`, lalu `border`, dan paling luar `margin`. Secara bawaan, `width` dan `height` cuma mengukur bagian isinya.
+ 
+Nilainya bisa `auto` (bawaan), ukuran panjang seperti `px` atau `cm`, persentase dari elemen pembungkus, `initial`, atau `inherit`. Misalnya `height: 200px` dan `width: 50%` membuat elemen setinggi 200 piksel dan selebar setengah pembungkusnya.
+ 
+`min-width`, `max-width`, `min-height`, dan `max-height` dipakai buat memberi batas paling kecil dan paling besar pada ukuran elemen, supaya tampilannya tetap enak di berbagai ukuran layar.
+ 
+Gampangnya, `max` itu batas atas dan `min` itu batas bawah. Elemen boleh membesar atau mengecil, asal tidak melewati batas tersebut.
+ 
+`max-width` mencegah elemen lebih lebar dari batas yang ditentukan. Ini berguna waktu jendela browser lebih kecil dari elemen, karena `width` biasa bisa memunculkan *scrollbar* ke samping, sedangkan `max-width` membuat elemen ikut mengecil.
  
 ## Attribute
  
