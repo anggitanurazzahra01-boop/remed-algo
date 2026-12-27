@@ -10,7 +10,11 @@ description: Dokumentasi operator perbandingan di Dart untuk membandingkan dua n
  
 ## General
  
-Operator perbandingan dipakai buat membandingkan dua nilai. Hasilnya cuma `true` atau `false`. Biasanya dipakai di `if` dan perulangan.
+jadi operator comparison adalah Operator perbandingan yang dipakai buat membandingkan dua nilai. Hasilnya cuma true atau false. Biasanya dipakai di if dan perulangan.
+
+Contohnya umur >= 18 itu seperti bertanya, apakah umurnya sudah 18 atau lebih? Jawabannya cuma ya (true) atau tidak (false). Jawaban ini bisa langsung dipakai atau disimpan dulu di variabel.
+
+Ada enam operatornya: ==, !=, >, <, >=, dan <=. Nilai int dan double yang sama dianggap setara, jadi 10 == 10.0 hasilnya true. Untuk teks, == dan != membedakan huruf besar dan kecil. Operator lebih besar dan lebih kecil tidak bisa dipakai pada String, jadi untuk mengurutkan teks dipakai compareTo().
  
 ## Attribute
  
