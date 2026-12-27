@@ -10,7 +10,11 @@ description: Dokumentasi operator is, is!, dan as untuk memeriksa tipe nilai di 
  
 ## General
  
-setelah saya baca w3school Operator ini dipakai buat mengecek tipe suatu nilai saat program jalan. Di contoh aku pakai tipe `Object`, yang bisa diisi apa saja selain `null`.
+Operator ini dipakai buat mengecek tipe suatu nilai saat program jalan. Di contoh aku pakai tipe Object, yang bisa diisi apa saja selain null.
+
+Ini berguna karena variabel Object bisa berisi apa saja, jadi program perlu tahu isinya dulu sebelum memakai fungsi khusus seperti toUpperCase().
+
+Ada tiga operatornya: is mengecek apakah nilai bertipe tertentu, is! kebalikannya, dan as memperlakukan nilai sebagai tipe tertentu. Setelah dicek dengan is di dalam if, Dart otomatis mengenali tipenya di blok itu (type promotion). Kalau as dipakai pada tipe yang salah, program error saat dijalankan.
  
 ## Attribute
  
