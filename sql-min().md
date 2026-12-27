@@ -9,11 +9,11 @@ description: "dokumentasi fungsi SQL MIN() untuk mencari nilai terkecil dalam su
 ---
 
 ## General
-jadi MIN() itu fungsi di SQL buat cari nilai paling kecil di suatu kolom. Bisa dipakai untuk angka, teks, atau tanggal. Kalau teks, yang diambil urutan paling awal. Kalau tanggal, yang diambil paling lama.
+MAX() itu fungsi di SQL buat cari nilai paling besar di suatu kolom. Bisa dipakai untuk angka, teks, atau tanggal. Kalau teks, yang diambil urutan paling akhir. Kalau tanggal, yang diambil paling baru.
 
-dan Disebut fungsi agregat karena banyak baris diringkas jadi satu nilai. Misalnya ada banyak harga barang, MIN() cukup mengembalikan satu harga yang paling murah. Kalau dipasangkan dengan GROUP BY, hasilnya satu nilai untuk tiap kelompok.
+Disebut fungsi agregat karena banyak baris diringkas jadi satu nilai. Misalnya ada banyak harga barang, MAX() cukup mengembalikan satu harga yang paling mahal. Kalau dipasangkan dengan GROUP BY, hasilnya satu nilai untuk tiap kelompok.
 
-Cara pakainya, tulis MIN(nama_kolom) setelah SELECT, lalu sebutkan tabelnya di FROM. Kalau cuma mau mencari di data tertentu, tambahkan WHERE. Kolom hasilnya bisa diberi nama pakai AS, misalnya SmallestPrice, supaya gampang dibaca. Kalau dipakai di kolom tanggal seperti BirthDate, hasilnya tanggal paling awal. Kalau mau nilai terkecil di tiap kategori, gabungkan dengan GROUP BY.
+Cara pakainya, tulis MAX(nama_kolom) setelah SELECT, lalu sebutkan tabelnya di FROM. Kalau cuma mau mencari di data tertentu, tambahkan WHERE. Kolom hasilnya bisa diberi nama pakai AS, misalnya HighestPrice, supaya gampang dibaca. Kalau dipakai di kolom tanggal seperti BirthDate, hasilnya tanggal paling baru. Kalau mau nilai terbesar di tiap kategori, gabungkan dengan GROUP BY.
 
 ## Attribute
 Bentuk dasar penulisannya seperti ini
