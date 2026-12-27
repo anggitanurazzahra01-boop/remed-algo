@@ -10,9 +10,11 @@ description: Dokumentasi cara menghindari pengulangan class di Tailwind CSS v2 d
  
 ## General
  
-Di Tailwind, tampilan biasanya dibuat langsung pakai *utility class*. Kalau proyeknya makin besar, gabungan class yang sama jadi sering diulang, misalnya di tombol, form, atau badge, dan susah dirawat. Solusinya, bagian yang berulang dipisah jadi komponen.
+nah Di Tailwind, tampilan biasanya dibuat langsung pakai *utility class*. Kalau proyeknya makin besar, gabungan class yang sama jadi sering diulang, misalnya di tombol, form, atau badge, dan susah dirawat. Solusinya, bagian yang berulang dipisah jadi komponen.
  
 *Utility class* itu class kecil yang tugasnya satu, misalnya `py-2` untuk padding atas bawah. *Extract component* artinya membungkus kumpulan class itu supaya cukup ditulis sekali dan bisa dipakai berkali-kali.
+ 
+Ada beberapa cara membuat komponen. Untuk bagian yang punya struktur HTML, dipakai template partial atau komponen JavaScript seperti Vue dan React. Untuk elemen kecil, class bisa digabung dengan `@apply`. Selain itu, komponen bisa dibuat lewat plugin dengan `addComponents()`.
  
 ## Attribute
  
