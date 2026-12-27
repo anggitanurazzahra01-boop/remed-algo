@@ -10,7 +10,11 @@ description: Dokumentasi operator aritmetika di MariaDB
  
 ## General
  
-Operator aritmetika dipakai buat hitung-hitungan di query, seperti tambah, kurang, kali, bagi, dan sisa bagi.
+jadi Operator aritmetika dipakai buat hitung-hitungan di query, seperti tambah, kurang, kali, bagi, dan sisa bagi.
+
+dan Hitungan bisa dilakukan pada angka langsung maupun pada kolom, misalnya price * quantity untuk mendapat total harga.
+
+Ada + untuk tambah, - untuk kurang atau tanda negatif, * untuk kali, / untuk bagi, dan % untuk sisa bagi. Pembagian dengan nol menghasilkan NULL.
  
 ## Attribute
  
