@@ -10,7 +10,11 @@ description: Contoh pemakaian if...else sehari-hari
  
 ## General
  
-Di bagian ini saya kumpulkan contoh `if...else` yang dekat dengan keseharian.
+Di bagian ini aku kumpulkan contoh `if...else` yang dekat dengan keseharian.
+ 
+Contohnya dipakai buat cek kode pintu, menentukan angka positif atau negatif, cek umur pemilih, angka genap atau ganjil, suhu, dan hak akses sistem.
+ 
+Di sini `if`, `else if`, dan `else` dipakai untuk masalah sehari-hari. Intinya sama: tentukan dulu syaratnya, lalu tentukan apa yang dilakukan kalau syarat itu benar atau salah.
  
 ## Attribute
  
