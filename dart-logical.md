@@ -10,9 +10,12 @@ description: Dokumentasi operator logika di Dart untuk menggabungkan nilai true 
  
 ## General
  
-jadi operator logika dipakai buat menggabungkan atau membalik nilai `true` dan `false`. Cuma bisa untuk `bool`, hasilnya juga `bool`. Berguna kalau syaratnya lebih dari satu.
- 
-Contohnya misal boleh masuk bioskop kalau sudah cukup umur dan punya tiket. Dua syarat itu digabung pakai `&&`. Kalau cukup salah satu saja, pakai `||`.
+Operator logika dipakai buat menggabungkan atau membalik nilai true dan false. Cuma bisa untuk bool, hasilnya juga bool. dan berguna kalau syaratnya lebih dari satu.
+
+Contohnya, boleh masuk bioskop kalau sudah cukup umur dan punya tiket. Dua syarat itu digabung pakai &&. Kalau cukup salah satu saja, pakai ||.
+
+Ada tiga operatornya. && hasilnya true kalau kedua sisi true, || hasilnya true kalau salah satu true, dan ! membalik nilai. Ketiganya bisa digabung dengan tanda kurung. Dart juga memakai short-circuit evaluation, yaitu berhenti mengecek kalau hasilnya sudah pasti, dan ini berguna untuk nilai yang bisa null.
+
 ## Attribute
  
 | Operator | Nama | Arti | Contoh |
