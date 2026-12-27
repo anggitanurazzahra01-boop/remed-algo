@@ -10,7 +10,11 @@ description: Dokumentasi properti height dan width di CSS
  
 ## General
  
-`height` dan `width` dipakai buat mengatur tinggi dan lebar elemen. Ukuran ini cuma untuk area isi (*content*), belum termasuk `padding`, `border`, dan `margin`.
+jadi `height` dan `width` dipakai buat mengatur tinggi dan lebar elemen. Ukuran ini cuma untuk area isi (*content*), belum termasuk `padding`, `border`, dan `margin`.
+ 
+Bayangkan elemen itu kotak. Bagian paling dalam adalah isi, dikelilingi `padding`, lalu `border`, dan paling luar `margin`. Secara bawaan, `width` dan `height` cuma mengukur bagian isinya.
+ 
+Nilainya bisa `auto` (bawaan), ukuran panjang seperti `px` atau `cm`, persentase dari elemen pembungkus, `initial`, atau `inherit`. Misalnya `height: 200px` dan `width: 50%` membuat elemen setinggi 200 piksel dan selebar setengah pembungkusnya.
  
 ## Attribute
  
