@@ -5,9 +5,9 @@ group: 3-C
 sorts: 8
 terms: programming
 owner: Anggita Nur Azzahra
-description: java if: Menjalankan kode kalau syaratnya benar
+description: Menjalankan kode kalau syaratnya benar
 ---
- 
+
 ## General
  
 `if` dipakai buat menjalankan kode kalau syaratnya `true`. Kalau `false`, kodenya dilewati.
