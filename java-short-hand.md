@@ -10,8 +10,12 @@ description: Versi singkat if...else
  
 ## General
  
-Ternary operator itu versi singkat `if...else`, biasanya untuk pilihan yang sederhana.
- 
+jadi Ternary operator itu versi singkat if...else, biasanya untuk pilihan yang sederhana.
+
+Disebut ternary karena ada tiga bagian: syarat, nilai kalau benar, dan nilai kalau salah. Tanda ? memisahkan syarat, tanda : memisahkan dua pilihan nilainya.
+
+Bentuknya variabel = (syarat) ? nilaiJikaTrue : nilaiJikaFalse;. Ini bisa menggantikan if...else sederhana yang beberapa baris jadi satu baris. Hasilnya juga bisa langsung dicetak di System.out.println().
+
 ## Attribute
  
 ```java
