@@ -10,8 +10,12 @@ description: if di dalam if
  
 ## General
  
-*Nested if* itu `if` di dalam `if`. Syarat kedua baru dicek kalau syarat pertama benar.
- 
+Nested if itu adalah if di dalam if. dimana syarat kedua baru dicek kalau syarat pertama benar.
+
+Contohnya cek umur dulu, baru cek kewarganegaraan. Kalau umurnya belum cukup, pengecekan kedua tidak perlu dilakukan sama sekali.
+
+Bentuknya if luar yang di dalamnya ada if lagi. Contoh di dunia nyata, seseorang bisa memilih kalau umurnya cukup dan dia warga negara. if dalam juga boleh punya else sendiri.
+
 ## Attribute
  
 ```java
