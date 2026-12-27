@@ -10,7 +10,11 @@ description: Dokumentasi operator assignment di MariaDB
  
 ## General
  
-jadi setelah saya baca w3school jadi Operator *assignment* dipakai buat memberi nilai ke variabel atau kolom.
+jadi Operator *assignment* dipakai buat memberi nilai ke variabel atau kolom.
+ 
+Variabel user diawali tanda `@` dan berguna buat menyimpan nilai sementara yang dipakai lagi di query berikutnya.
+ 
+Ada dua operatornya, `:=` dan `=`. `:=` selalu berarti memberi nilai, sedangkan `=` baru memberi nilai kalau dipakai di `SET` atau klausa `SET` pada `UPDATE` dan `INSERT`.
  
 ## Attribute
  
