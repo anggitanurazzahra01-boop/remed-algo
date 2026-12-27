@@ -10,7 +10,11 @@ description: Dokumentasi modul os untuk membaca informasi sistem operasi
  
 ## General
  
-OS module dipakai buat mengambil informasi dari sistem operasi, misalnya jenis OS, CPU, memori, user, dan jaringan. Modul bawaan Node.js, jadi tidak perlu di-install.
+jadi OS module dipakai buat mengambil informasi dari sistem operasi, misalnya jenis OS, CPU, memori, user, dan jaringan. Modul bawaan Node.js, jadi tidak perlu di-install.
+ 
+Misalnya aplikasi bisa mengecek sisa memori sebelum menjalankan proses berat, atau memilih folder penyimpanan yang sesuai dengan OS pemakainya.
+ 
+Modul ini dipanggil dengan `require('os')` atau `import`. Isinya method untuk melihat arsitektur dan jenis OS, data user dan folder *home*, CPU, memori, jaringan, dan lama sistem menyala. Semua method-nya langsung mengembalikan hasil (*synchronous*).
  
 ## Attribute
  
