@@ -1,8 +1,8 @@
 ---
 date: 2026-12-27 20:32:00 +0700
-title: CSS Min/Max Height dan Width
-group: 3-C
-sorts: 8
+title: css-min-max-height-width
+group: css
+sorts: 1
 terms: programming
 owner: Anggita Nur Azzahra
 description: Dokumentasi batas minimum dan maksimum tinggi dan lebar di CSS
