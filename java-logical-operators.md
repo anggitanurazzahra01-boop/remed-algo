@@ -1,8 +1,8 @@
 ---
 date: 2026-12-26 12:56:00 +0700
-title: Java Logical Operators in Conditions
-group: 3-C
-sorts: 8
+title: java-logical-operators-in-conditions
+group: java
+sorts: 1
 terms: programming
 owner: Anggita Nur Azzahra
 description: Menggabungkan atau membalik syarat
