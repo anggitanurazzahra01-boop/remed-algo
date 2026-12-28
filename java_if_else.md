@@ -2,7 +2,7 @@
 date: 2026-12-27 09:42:00 +0700
 title: java-if-else
 group: java
-sorts: 1
+sorts: 14
 terms: programming
 owner: Anggita Nur Azzahra
 description: Dokumentasi percabangan di Java, mulai dari if, else dan sampai contoh pemakaiannya
