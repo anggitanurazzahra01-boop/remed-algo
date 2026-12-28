@@ -2,7 +2,7 @@
 date: 2026-12-26 12:56:00 +0700
 title: java-logical-operators-in-conditions
 group: java
-sorts: 1
+sorts: 14
 terms: programming
 owner: Anggita Nur Azzahra
 description: Menggabungkan atau membalik syarat
