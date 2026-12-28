@@ -2,7 +2,7 @@
 date: 2026-12-27 08:55:00 +0700
 title: java-else
 group: java
-sorts: 1
+sorts: 14
 terms: programming
 owner: Anggita Nur Azzahra
 description: Menjalankan kode kalau syarat if salah
