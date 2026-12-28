@@ -2,7 +2,7 @@
 date: 2026-12-27 22:23:00 +0700
 title: mariadb-arithmetic-operators
 group: mariadb
-sorts: 1
+sorts: 11
 terms: programming
 owner: Anggita Nur Azzahra
 description: Dokumentasi operator aritmetika di MariaDB
