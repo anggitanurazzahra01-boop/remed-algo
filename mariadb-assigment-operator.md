@@ -1,8 +1,8 @@
 ---
 date: 2026-12-27 22:56:00 +0700
-title: MariaDB Assignment Operators
-group: 3-C
-sorts: 8
+title: mariadb-assignment-operators
+group: mariadb
+sorts: 1
 terms: programming
 owner: Anggita Nur Azzahra
 description: Dokumentasi operator assignment di MariaDB
