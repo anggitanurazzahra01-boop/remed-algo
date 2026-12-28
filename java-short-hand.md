@@ -2,7 +2,7 @@
 date: 2026-12-26 10:58:00 +0700
 title: java-short-hand-if-else
 group: java
-sorts: 1
+sorts: 14
 terms: programming
 owner: Anggita Nur Azzahra
 description: Versi singkat if...else
