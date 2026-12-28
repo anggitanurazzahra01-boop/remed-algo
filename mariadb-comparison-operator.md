@@ -1,8 +1,8 @@
 ---
 date: 2026-12-27 23:33:00 +0700
-title: MariaDB Comparison Operators
-group:
-sorts: 21
+title: mariadb-comparison-operators
+group: mariadb
+sorts: 1
 terms: programming
 owner: Anggita Nur Azzahra
 description: Dokumentasi operator perbandingan di MariaDB
