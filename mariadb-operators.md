@@ -1,8 +1,8 @@
 ---
 date: 2026-12-28 01:03:00 +0700
-title: MariaDB Operators
-group: 3-C
-sorts: 18
+title: mariadb-operators
+group: mariadb
+sorts: 1
 terms: programming
 owner: Anggita Nur Azzahra
 description: Dokumentasi operator di MariaDB, mulai dari aritmetika sampai l
