@@ -1,8 +1,8 @@
 ---
 date: 2026-12-26 13:50:00 +0700
-title: Java If ... Else Examples
-group: 3-C
-sorts: 8
+title: java-reallife-examples
+group: java
+sorts: 1
 terms: programming
 owner: Anggita Nur Azzahra
 description: Contoh pemakaian if...else sehari-hari
