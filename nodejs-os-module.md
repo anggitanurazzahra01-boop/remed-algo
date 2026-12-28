@@ -1,8 +1,8 @@
 ---
 date: 2026-12-27 16:11:00 +0700
-title: Node.js OS Module
-group: 3-C
-sorts: 8
+title: nodejs-os-module
+group: nodejs
+sorts: 1
 terms: programming
 owner: Anggita Nur Azzahra
 description: Dokumentasi modul os untuk membaca informasi sistem operasi
