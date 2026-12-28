@@ -1,8 +1,8 @@
 ---
 date: 2026-12-27 21:01:00 +0700
-title: CSS Box Model
-group: 3-C
-sorts: 8
+title: css-box-model
+group: css
+sorts: 1
 terms: programming
 owner: Anggita Nur Azzahra
 description: Dokumentasi konsep CSS Box Model, perhitungan ukuran total, dan contoh penerapan
