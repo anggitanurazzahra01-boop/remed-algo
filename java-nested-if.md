@@ -1,8 +1,8 @@
 ---
 date: 2026-12-26 11:44:00 +0700
-title: Java Nested If
-group: 3-C
-sorts: 8
+title: java-nested-if
+group: java
+sorts: 1
 terms: programming
 owner: Anggita Nur Azzahra
 description: if di dalam if
