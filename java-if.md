@@ -1,8 +1,8 @@
 ---
 date: 2026-12-26 08:06:00 +0700
-title: Java If
-group: 3-C
-sorts: 8
+title: java-if
+group: java
+sorts: 1
 terms: programming
 owner: Anggita Nur Azzahra
 description: Menjalankan kode kalau syaratnya benar
