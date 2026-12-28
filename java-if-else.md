@@ -2,7 +2,7 @@
 date: 2026-12-26 09:57:00 +0700
 title: java-if-else
 group: java
-sorts: 1
+sorts: 14
 terms: programming
 owner: Anggita Nur Azzahra
 description: Mengecek syarat baru kalau syarat sebelumnya salah
