@@ -2,7 +2,7 @@
 date: 2026-12-26 08:06:00 +0700
 title: java-if
 group: java
-sorts: 1
+sorts: 14
 terms: programming
 owner: Anggita Nur Azzahra
 description: Menjalankan kode kalau syaratnya benar
