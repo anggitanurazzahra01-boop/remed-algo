@@ -2,7 +2,7 @@
 date: 2026-12-27 15:02:00 +0700
 title: nodejs-path-module
 group: nodejs
-sorts: 1
+sorts: 24
 terms: programming
 owner: Anggita Nur Azzahra
 description: Dokumentasi modul path untuk mengolah alamat file
