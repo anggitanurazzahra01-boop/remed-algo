@@ -2,7 +2,7 @@
 date: 2026-12-26 T 22:29:00 + 07:00
 title: "sql-min"
 group: sql
-sorts: 1
+sorts: 17
 terms: "programing"
 owner: Anggita Nur Azzahra
 description: "dokumentasi fungsi SQL MIN() untuk mencari nilai terkecil dalam suatu kolom"
