@@ -1,8 +1,8 @@
 ---
 date: 2026-12-26 07:34:00 +0700
-title: Dart Type Test Operators
-group: 3-C
-sorts: 
+title: dart-type-test-operators
+group: dart
+sorts: 1
 terms: programming
 owner: Anggita Nur Azzahra
 description: Dokumentasi operator is, is!, dan as untuk memeriksa tipe nilai di Dart
