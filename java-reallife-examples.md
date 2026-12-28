@@ -2,7 +2,7 @@
 date: 2026-12-26 13:50:00 +0700
 title: java-reallife-examples
 group: java
-sorts: 1
+sorts: 14
 terms: programming
 owner: Anggita Nur Azzahra
 description: Contoh pemakaian if...else sehari-hari
