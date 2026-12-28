@@ -1,8 +1,8 @@
 ---
 date: 2026-12-26 02:06:00 +0700
-title: Dart Logical Operators
-group: 3-C
-sorts: 8
+title: dart-logical-operators
+group: dart
+sorts: 1
 terms: programming
 owner: Anggita Nur Azzahra
 description: Dokumentasi operator logika di Dart untuk menggabungkan nilai true dan false
